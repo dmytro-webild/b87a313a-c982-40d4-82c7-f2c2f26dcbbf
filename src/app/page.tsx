@@ -31,7 +31,7 @@ export default function WebAgency2Page() {
     >
       <ReactLenis root>
         <NavbarLayoutFloatingOverlay
-          brandName="Webild"
+          brandName="MASKED SURTI"
           navItems={[
             { name: "Work", id: "work" },
             { name: "Services", id: "services" },
